@@ -26,3 +26,7 @@ All VMs run on VirtualBox's Internal Network ("Active Directory Network"), keepi
 - Group Policy configuration and enforcement
 - Windows Security event log analysis (Event IDs 4625, 4740)
 - Incident timeline reconstruction
+
+## Full Report
+
+See [Home Lab Report - AD Domain Controller Build](./Home%20Lab%20Report%20-%20AD%20Domain%20Controller%20Build.pdf) for the consolidated write-up with all evidence and the Statement of Purpose paragraph.

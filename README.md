@@ -1,6 +1,14 @@
 # Security-Analyst-Portfolio
 Learning-based cybersecurity portfolio demonstrating foundational security skills, documentation, and continuous growth.
 
+---
+## Projects
+
+### [Active Directory Home Lab (8GB RAM Constraint)](./Active%20Directory-Homelab-8gbRam/ad-homelab-8gb-ram/)
+A Windows Server 2025 Active Directory lab built entirely on an 8GB RAM laptop — domain controller deployment, Group Policy enforcement, RSAT-based administration, and Windows Security event log investigation.
+
+### [Google Cybersecurity Professional Certificate — Coursework](./Google-Cybersecurity-Certificate/)
+Risk assessment, SQL, Linux file permissions, incident reporting, and controls/compliance artifacts from the Google Cybersecurity Professional Certificate.
 
 ---
 Professional Statement
